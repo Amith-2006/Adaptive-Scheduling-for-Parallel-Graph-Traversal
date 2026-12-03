@@ -1,4 +1,4 @@
-# Adaptive Scheduling for Parallel Breadth-First Search
+# Metadata-Guided Scheduling Policy Selection for Level-Synchronous Parallel Graph Traversal: An Empirical Study of Workload-Aware Load Balancing in Breadth-First Search
 
 An experimental study of scheduling strategies for parallel Breadth-First Search (BFS), implemented in C++17 and OpenMP.
 
